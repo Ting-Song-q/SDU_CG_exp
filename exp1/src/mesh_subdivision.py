@@ -18,7 +18,7 @@ class MeshSubdivision:
         pm_mesh = pymeshlab.Mesh(self.mesh.vertices, self.mesh.faces)
         ms.add_mesh(pm_mesh)
         for _ in range(iterations):
-            ms.apply_filter('meshing_surface_subdivision_loop')
+            ms.apply_filter('meshing_surface_subdivision_loop', iterations = iterations)
         subdivided = ms.current_mesh()
         vertices = subdivided.vertex_matrix()
         faces = subdivided.face_matrix()

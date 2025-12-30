@@ -1,11 +1,9 @@
 # 计算机图形学实验
-赵晓涛 202300260010 
-计算机图形学实验汇报，选取的两项实验内容分别是：
 1. Mesh processing
 2. Solar system
 
 ## requirements
-![alt text](image-1.png)
+![alt text](image.png)
 
 ## Mesh Processing
 ### 实现细节
@@ -18,5 +16,15 @@ cd \exp1\src
 python main.py
 ```
 
+## Solar system
+### 实现细节
+利用仿射变换、纹理映射、光栅化绘制、交互式控制等方法进行实现
+### 运行
+```bash
+cd exp2
+python main.py 
+```
+
 ## AI使用情况
-可视化界面以及实验代码的部分bug修改使用AI辅助完成
+在Mesh Processing实验的可视化界面的展示有AI辅助
+实验代码的部分bug修改有AI辅助
