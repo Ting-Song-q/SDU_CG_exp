@@ -3,6 +3,7 @@
 2. Solar system
 
 ## requirements
+python==3.10
 ![alt text](image.png)
 
 ## Mesh Processing
