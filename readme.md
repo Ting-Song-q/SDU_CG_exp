@@ -1,4 +1,4 @@
-# 计算机图形学实验
+# 山东大学计算机图形学实验
 1. Mesh processing
 2. Solar system
 
