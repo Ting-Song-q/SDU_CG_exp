@@ -2,9 +2,6 @@
 1. Mesh processing
 2. Solar system
 
-## requirements
-python==3.10<br>
-![alt text](image.png)
 
 ## Mesh Processing
 ### 实现细节
